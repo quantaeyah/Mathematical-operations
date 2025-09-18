@@ -1,0 +1,38 @@
+#Quantaeyah Berry
+#9/18/25
+#this progrem   Mathematical operations 
+
+
+# Greeting and user input
+first_name = input("Enter your first name: ")
+last_name = input("Enter your last name: ")
+print(f"Hello, {first_name} {last_name}! Welcome to the math program.")
+
+# Ask for two numbers
+num1 = float(input("Enter the first number: "))
+num2 = float(input("Enter the second number: "))
+
+# Perform and display mathematical operations
+print(f"\nHere are the results of the operations with {num1} and {num2}:")
+
+# Addition
+print(f"{num1} + {num2} = {num1 + num2}")
+
+# Subtraction
+print(f"{num1} - {num2} = {num1 - num2}")
+
+# Multiplication
+print(f"{num1} * {num2} = {num1 * num2}")
+
+# Division
+if num2 != 0:
+    print(f"{num1} / {num2} = {num1 / num2}")
+else:
+    print("Division by zero is not allowed.")
+
+# Modulo
+if num2 != 0:
+    print(f"{num1} % {num2} = {num1 % num2}")
+else:
+    print("Modulo by zero is not allowed.")
+To Submit:b
